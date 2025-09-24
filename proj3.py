@@ -1,0 +1,18 @@
+import pygame
+pygame.init()
+screen = pygame.display.set_mode((400, 300))
+
+done = False
+while not done:
+  for event in pygame.event.get():
+    if event.type == pygame.QUIT:
+      done = True
+
+  screen.fill((0, 0, 0))  
+  pygame.draw.rect(screen, 'red', pygame.Rect(30, 30, 120, 60))  
+  pygame.display.flip()
+
+  #First it came square then I fixed it to Rectangle
+
+  #CREATED RECTANGLE IN THIS PROJECT
+  
